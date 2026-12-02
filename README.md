@@ -2,7 +2,7 @@
 
 GdeiAssistant 组织的社区资料、默认模板与共享仓库卫生基线仓库。
 
-> 可复用的 PR 治理门禁已统一维护在 [Pigbibi/PrGovernance](https://github.com/Pigbibi/PrGovernance)，各子仓库直接固定其 commit SHA 引用。
+> 可复用的 PR 治理门禁已统一维护在 [CodeGovernanceLab/PrGovernance](https://github.com/CodeGovernanceLab/PrGovernance)，各子仓库直接固定其 commit SHA 引用。
 
 ## 目录说明
 
