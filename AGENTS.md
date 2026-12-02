@@ -33,7 +33,7 @@ actionlint -shellcheck= -pyflakes=
 
 ## 不要做
 
-- 不要在这里重新维护或拷贝 `pr-governance/`；PR 治理动作统一引用 `Pigbibi/PrGovernance/pr-governance@<SHA>`。
+- 不要在这里重新维护或拷贝 `pr-governance/`；PR 治理动作统一引用 `CodeGovernanceLab/PrGovernance/pr-governance@<SHA>`。
 - 不要在 `README.md` 的 `## License` 之后追加任何章节，也不要破坏 `actions/` 的输入输出契约。
 - 不要削弱 `.gitignore` 防泄露规则或提交真实账号、校园凭据与私有 ID。
 
