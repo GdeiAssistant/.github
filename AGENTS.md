@@ -42,6 +42,11 @@ actionlint -shellcheck= -pyflakes=
 - 判断一次改动是否干净看 `git diff` 和 `git ls-files`；`.gitignore` 只拦截未跟踪文件。
 <!-- content-boundary:end -->
 
+## Agent 身份
+
+- 编码 agent 通过 CGL Agent Builder App 推分支、开 PR；只有 CGL Agent Coordinator App 能合并到默认分支，由分支规则强制。agent 会话中不使用个人登录或个人 token。
+- 角色、权限边界和主机配置见 [CodeGovernanceLab/AgentOps](https://github.com/CodeGovernanceLab/AgentOps/blob/main/docs/roles.md)。
+
 ## 提交与 PR
 
 - Commit 标题遵循英文 Conventional Commits（`feat`、`fix`、`docs`、`refactor`、`test`、`chore`、`perf`、`ci`、`build`），不超过 72 字符。
