@@ -44,7 +44,7 @@ actionlint -shellcheck= -pyflakes=
 
 ## Agent 身份
 
-- 编码 agent 通过 CGL Agent Builder App 推分支、开 PR；只有 CGL Agent Coordinator App 能合并到默认分支，由分支规则强制。agent 会话中不使用个人登录或个人 token。
+- 编码 agent 通过 AgentOps - Builder App 推分支、开 PR；只有 AgentOps - Coordinator App 能合并到默认分支，由分支规则强制。agent 会话中不使用个人登录或个人 token。
 - 角色、权限边界和主机配置见 [CodeGovernanceLab/AgentOps](https://github.com/CodeGovernanceLab/AgentOps/blob/main/docs/roles.md)。
 
 ## 提交与 PR
