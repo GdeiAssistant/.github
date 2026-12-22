@@ -1,3 +1,18 @@
 {
-  "closed_branch_grace_days": 7
+  "closed_branch_grace_days": 7,
+  "auto_pins": true,
+  "auto_code_paths": [
+    "src",
+    "app/src",
+    "GdeiAssistant-iOS",
+    "GdeiAssistant-iOSTests",
+    "GdeiAssistant-iOSUITests",
+    "services",
+    "pages",
+    "subpackages",
+    "components",
+    "utils",
+    "mock",
+    "tests"
+  ]
 }
