@@ -1,6 +1,7 @@
 {
   "closed_branch_grace_days": 7,
   "auto_pins": true,
+  "auto_workflows": true,
   "auto_code_paths": [
     "src",
     "app/src",
@@ -13,6 +14,10 @@
     "components",
     "utils",
     "mock",
-    "tests"
+    "tests",
+    "design/generated",
+    "frontend/src/styles",
+    "frontend/src/utils/secretPalette.js",
+    "frontend/src/views/secret"
   ]
 }
